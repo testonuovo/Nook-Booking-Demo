@@ -121,5 +121,21 @@ footer {
     }
 }
 p {
-text-align:center;
+    text-align: center;
+}
+
+.hero-content,
+.booking {
+    width: 100%;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.booking .btn {
+    margin-left: auto;
+    margin-right: auto;
+}
+
+footer p {
+    text-align: center;
 }
