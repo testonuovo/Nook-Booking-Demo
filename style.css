@@ -163,3 +163,15 @@ h1 {
         font-size: 34px;
     }
 }
+/* FOOTER */
+footer {
+    background: #24211e;
+    color: #f5f0e6;
+    text-align: center;
+    padding: 25px 15px;
+    font-size: 12px;
+}
+
+footer p {
+    text-align: center;
+}
