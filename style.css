@@ -35,6 +35,44 @@ footer p {
     text-align: center;
 }
 
+
+.booking {
+    width: 100%;
+    max-width: 750px;
+    padding: 100px 20px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.booking h2 {
+    font-family: Georgia, serif;
+    font-size: 42px;
+    margin-bottom: 20px;
+}
+
+.booking p:not(.eyebrow) {
+    line-height: 1.8;
+    margin-bottom: 30px;
+}
+
+.booking .btn {
+    display: inline-block;
+    margin: 0 auto;
+}
+
+/* FOOTER */
+footer {
+    background: #24211e;
+    color: #f5f0e6;
+    text-align: center;
+    padding: 25px 15px;
+    font-size: 12px;
+}
+
+footer p {
+    text-align: center;
+}
+
 /* SEZIONE VIDEO */
 .nuovo {
     width: 100%;
@@ -51,7 +89,7 @@ footer p {
     margin-bottom: 30px;
 }
 
-.nuovo .btn {
+.nuovo a.btn {
     display: inline-block;
     background: #c6a15b;
     color: #211d18;
@@ -62,26 +100,7 @@ footer p {
     transition: 0.3s;
 }
 
-.nuovo .btn:hover {
+.nuovo a.btn:hover {
     background: #e0bd7b;
     transform: translateY(-3px);
-}
-
-/* RESPONSIVE */
-@media (max-width: 600px) {
-    .hero-content {
-        margin-top: 120px;
-    }
-
-    .booking h2 {
-        font-size: 34px;
-    }
-
-    .nuovo {
-        padding: 75px 20px;
-    }
-
-    .nuovo p {
-        font-size: 24px;
-    }
 }
