@@ -109,7 +109,7 @@ h1 {
 }
 
 /* SEZIONE VIDEO */
-.nuovo {
+.video {
     width: 100%;
     background: #24211e;
     color: #f5f0e6;
@@ -117,28 +117,28 @@ h1 {
     text-align: center;
 }
 
-.nuovo h2 {
+.video h2 {
     font-family: Georgia, serif;
     font-size: 42px;
     margin-bottom: 20px;
     color: #f5f0e6;
 }
 
-.nuovo p:not(.eyebrow) {
+.video p:not(.eyebrow) {
     max-width: 600px;
     margin: 0 auto 30px;
     line-height: 1.8;
     color: #f5f0e6;
 }
 
-.nuovo .eyebrow {
+.video .eyebrow {
     color: #c6a15b;
     letter-spacing: 3px;
     font-size: 12px;
     margin-bottom: 20px;
 }
 
-.nuovo .btn {
+.video .btn {
     display: inline-block;
     background: #c6a15b;
     color: #211d18;
@@ -149,7 +149,7 @@ h1 {
     transition: 0.3s;
 }
 
-.nuovo .btn:hover {
+.video .btn:hover {
     background: #e0bd7b;
     transform: translateY(-3px);
 }
@@ -174,7 +174,7 @@ footer p {
         font-size: 34px;
     }
 
-    .nuovo {
+    .video {
         padding: 75px 20px;
     }
 }
