@@ -44,10 +44,32 @@ footer p {
     }
 }
 
-#nuovo{
+.nuovo {
     background: #24211e;
     color: #f5f0e6;
-    max-width: 100%;
-    padding: 100px 200px;
-    
+    text-align: center;
+    padding: 100px 20px;
+}
+
+.nuovo p {
+    color: #c6a15b;
+    font-family: Georgia, serif;
+    font-size: 28px;
+    margin-bottom: 30px;
+}
+
+.nuovo .btn {
+    display: inline-block;
+    background: #c6a15b;
+    color: #211d18;
+    padding: 16px 30px;
+    text-decoration: none;
+    font-weight: bold;
+    letter-spacing: 1px;
+    transition: 0.3s;
+}
+
+.nuovo .btn:hover {
+    background: #e0bd7b;
+    transform: translateY(-3px);
 }
