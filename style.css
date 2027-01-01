@@ -1,3 +1,20 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f5f0e6;
+    color: #24211e;
+}
+
+/* PRENOTAZIONI */
 .booking {
     width: 100%;
     max-width: 750px;
@@ -19,63 +36,13 @@
 
 .booking .btn {
     display: inline-block;
-    margin: 0 auto;
 }
 
-/* FOOTER */
-footer {
-    background: #24211e;
-    color: #f5f0e6;
-    text-align: center;
-    padding: 25px 15px;
-    font-size: 12px;
-}
-
-footer p {
-    text-align: center;
-}
-
-
-.booking {
-    width: 100%;
-    max-width: 750px;
-    padding: 100px 20px;
-    margin: 0 auto;
-    text-align: center;
-}
-
-.booking h2 {
-    font-family: Georgia, serif;
-    font-size: 42px;
-    margin-bottom: 20px;
-}
-
-.booking p:not(.eyebrow) {
-    line-height: 1.8;
-    margin-bottom: 30px;
-}
-
-.booking .btn {
-    display: inline-block;
-    margin: 0 auto;
-}
-
-/* FOOTER */
-footer {
-    background: #24211e;
-    color: #f5f0e6;
-    text-align: center;
-    padding: 25px 15px;
-    font-size: 12px;
-}
-
-footer p {
-    text-align: center;
-}
+/* SEZIONE VIDEO */
 .nuovo {
+    width: 100%;
     background: #24211e;
     color: #f5f0e6;
-    width: 100%;
     padding: 100px 20px;
     text-align: center;
 }
@@ -84,17 +51,21 @@ footer p {
     font-family: Georgia, serif;
     font-size: 42px;
     margin-bottom: 20px;
+    color: #f5f0e6;
 }
 
-.nuovo p {
+.nuovo p:not(.eyebrow) {
+    max-width: 600px;
+    margin: 0 auto 30px;
     line-height: 1.8;
-    margin-bottom: 25px;
+    color: #f5f0e6;
 }
 
 .nuovo .eyebrow {
     color: #c6a15b;
     letter-spacing: 3px;
     font-size: 12px;
+    margin-bottom: 20px;
 }
 
 .nuovo .btn {
@@ -105,11 +76,35 @@ footer p {
     text-decoration: none;
     font-weight: bold;
     letter-spacing: 1px;
+    transition: 0.3s;
 }
 
+.nuovo .btn:hover {
+    background: #e0bd7b;
+    transform: translateY(-3px);
+}
+
+/* FOOTER */
+footer {
+    background: #24211e;
+    color: #f5f0e6;
+    text-align: center;
+    padding: 25px 15px;
+    font-size: 12px;
+}
+
+footer p {
+    text-align: center;
+}
+
+/* VERSIONE MOBILE */
 @media (max-width: 600px) {
+    .booking h2,
     .nuovo h2 {
         font-size: 34px;
     }
-}
 
+    .nuovo {
+        padding: 75px 20px;
+    }
+}
