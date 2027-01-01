@@ -43,24 +43,11 @@ footer p {
         font-size: 34px;
     }
 }
-#video {
+
+#nuovo{
     background: #24211e;
     color: #f5f0e6;
     max-width: 100%;
-    padding: 100px 20px;
-}
-
-#video h2 {
-    color: #f5f0e6;
-}
-
-#video p:not(.eyebrow) {
-    max-width: 600px;
-    margin: 0 auto 30px;
-    color: #e5dfd3;
-    line-height: 1.8;
-}
-
-#video .btn {
-    margin-top: 10px;
+    padding: 100px 200px;
+    
 }
