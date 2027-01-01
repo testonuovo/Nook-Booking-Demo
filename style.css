@@ -78,8 +78,7 @@ h1 {
     letter-spacing: 1px;
     cursor: pointer;
     transition: 0.3s;
-    border-radius:19px;
-}
+    }
 
 .btn:hover {
     background: #e0bd7b;
